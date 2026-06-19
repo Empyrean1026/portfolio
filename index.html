@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Your Name</title>
+
+  <!-- 样式表 -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Font Awesome 图标库（用于社交图标） -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       ヘッダー（导航栏）
+       ============================================================ -->
+  <header id="header">
+    <div class="container header-inner">
+      <!-- Logo / 名称 -->
+      <a href="#hero" class="logo">Portfolio</a>
+
+      <!-- 桌面导航 -->
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#timeline" class="nav-link">Timeline</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <!-- 深色模式切换按钮 -->
+        <button id="theme-toggle" class="theme-toggle" aria-label="テーマ切替">
+          <i class="fas fa-moon"></i>
+        </button>
+      </nav>
+
+      <!-- 移动端汉堡菜单按钮 -->
+      <button id="hamburger" class="hamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+
+  <!-- ============================================================
+       ヒーロー（首页欢迎区）
+       ============================================================ -->
+  <section id="hero" class="hero">
+    <!-- 粒子背景 Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <div class="hero-content">
+      <!-- 打字机效果文字 -->
+      <p class="hero-greeting">こんにちは、私は</p>
+      <h1 class="hero-name">
+        <span id="typewriter"></span><span class="cursor">|</span>
+      </h1>
+      <p class="hero-subtitle" id="hero-subtitle">
+        IT エンジニアを目指す / 大学院進学希望
+      </p>
+      <!-- 按钮组 -->
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">作品を見る</a>
+        <a href="#contact" class="btn btn-outline">お問い合わせ</a>
+      </div>
+    </div>
+
+    <!-- 向下滚动指示箭头 -->
+    <div class="scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       About（关于我）
+       ============================================================ -->
+  <section id="about" class="section">
+    <div class="container">
+      <!-- 区段标题 -->
+      <h2 class="section-title reveal">About Me</h2>
+      <p class="section-subtitle reveal">私について</p>
+
+      <div class="about-grid">
+        <!-- 头像区域（占位圆形） -->
+        <div class="about-avatar reveal">
+          <img src="images/myself.jpg" alt="李　玄鑑リ　ゲンカン" 
+           style="width:240px;height:240px;border-radius:50%;object-fit:cover;box-shadow:0 20px 
+           60px rgba(99,102,241,0.2);" />
+        </div>
+
+        <!-- 自我介绍文字 -->
+        <div class="about-text reveal">
+          <h3>自己紹介</h3>
+          <p>
+            はじめまして。李　玄鑑と申します。現在、東海大学で情報工学を学んでおり、
+            2026年より日本でのITエンジニア就職、または大学院進学を目指して準備を進めています。
+          </p>
+          <p>
+            学生時代からWeb開発・ソフトウェアエンジニアリングに興味を持ち、
+            フロントエンドからバックエンドまで幅広く学んできました。
+            また、日本のIT文化と技術力の高さに魅力を感じ、日本でのキャリアを志望しています。
+          </p>
+          <p>
+            日本語能力：JLPT N1レベル 113/ 英語：TOEIC 485
+          </p>
+
+          <!-- 基本信息列表 -->
+          <div class="about-info">
+            <div class="info-item">
+              <span class="info-label">名前</span>
+              <span class="info-value">リ　ゲンカン</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">所在地</span>
+              <span class="info-value">東京 / 豊島区</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">メール</span>
+              <span class="info-value">lxj20001026@gmail.com</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">言語</span>
+              <span class="info-value">日本語 / 中文 / English</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       Skills（技能图谱）
+       ============================================================ -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title reveal">Skills</h2>
+      <p class="section-subtitle reveal">スキル</p>
+
+      <div class="skills-grid">
+        <!-- 每个技能分类是一张卡片 -->
+        <div class="skill-category reveal">
+          <h3><i class="fas fa-code"></i> フロントエンド</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>HTML / CSS</span><span>90%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>JavaScript</span><span>80%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>React</span><span>70%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>TypeScript</span><span>65%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="65"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <h3><i class="fas fa-server"></i> バックエンド</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Node.js</span><span>75%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Python</span><span>70%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Java</span><span>60%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="60"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>SQL</span><span>65%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="65"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <h3><i class="fas fa-tools"></i> ツール・その他</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Git / GitHub</span><span>85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Docker</span><span>60%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="60"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Linux</span><span>70%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Figma</span><span>55%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="55"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       Projects（项目展示）
+       ============================================================ -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Projects</h2>
+      <p class="section-subtitle reveal">プロジェクト</p>
+
+      <div class="projects-grid">
+        <!-- 项目卡片 1 -->
+        <div class="project-card reveal" data-project="0">
+          <div class="project-thumb" style="background: linear-gradient(135deg, #6366f1, #8b5cf6);">
+            <i class="fas fa-shopping-cart"></i>
+          </div>
+          <div class="project-info">
+            <h3>ECサイト</h3>
+            <p>React×Node.js で構築したフルスタックECサイト</p>
+            <div class="project-tags">
+              <span>React</span><span>Node.js</span><span>MongoDB</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 项目卡片 2 -->
+        <div class="project-card reveal" data-project="1">
+          <div class="project-thumb" style="background: linear-gradient(135deg, #f43f5e, #ec4899);">
+            <i class="fas fa-robot"></i>
+          </div>
+          <div class="project-info">
+            <h3>AI チャットボット</h3>
+            <p>自然言語処理を活用した対話型AIアシスタント</p>
+            <div class="project-tags">
+              <span>Python</span><span>Flask</span><span>OpenAI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 项目卡片 3 -->
+        <div class="project-card reveal" data-project="2">
+          <div class="project-thumb" style="background: linear-gradient(135deg, #06b6d4, #3b82f6);">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <div class="project-info">
+            <h3>データ分析ダッシュボード</h3>
+            <p>リアルタイムデータを可視化する管理画面</p>
+            <div class="project-tags">
+              <span>Vue.js</span><span>D3.js</span><span>Express</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 项目卡片 4 -->
+        <div class="project-card reveal" data-project="3">
+          <div class="project-thumb" style="background: linear-gradient(135deg, #10b981, #059669);">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <div class="project-info">
+            <h3>タスク管理アプリ</h3>
+            <p>Flutter で開発したクロスプラットフォームToDoアプリ</p>
+            <div class="project-tags">
+              <span>Flutter</span><span>Firebase</span><span>Dart</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       プロジェクト詳細モーダル
+       ============================================================ -->
+  <div id="project-modal" class="modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div class="modal-body">
+        <!-- 动态由 JavaScript 填充 -->
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+       Timeline（时间轴 — 学习经历）
+       ============================================================ -->
+  <section id="timeline" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title reveal">Timeline</h2>
+      <p class="section-subtitle reveal">学歴・経歴</p>
+
+      <div class="timeline">
+        <!-- 每个时间轴条目 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2025.04 - 現在</div>
+          <div class="timeline-content">
+            <h3>東海大学大学院</h3>
+            <p class="timeline-sub">情報工学科 修士課程</p>
+            <p>自然言語処理・機械学習に関する研究に従事。論文執筆中。</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2019.09 - 2023.06</div>
+          <div class="timeline-content">
+            <h3>吉林大学珠海学院</h3>
+            <p class="timeline-sub">情報工学科 ビッグデータサイエンス</p>
+            <p>Web開発・データベース・アルゴリズムを中心に学ぶ。GPA 2.8/4.0。</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2023.07 - 2025.03</div>
+          <div class="timeline-content">
+            <h3>ヒューマンアカデミー日本語学校</h3>
+            <p class="timeline-sub">日本語</p>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       Contact（联系我）
+       ============================================================ -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Contact</h2>
+      <p class="section-subtitle reveal">お問い合わせ</p>
+
+      <div class="contact-grid">
+        <!-- 联系表单 -->
+        <form id="contact-form" class="contact-form reveal">
+          <div class="form-group">
+            <label for="form-name">お名前</label>
+            <input type="text" id="form-name" placeholder="例：山田 太郎" required />
+          </div>
+          <div class="form-group">
+            <label for="form-email">メールアドレス</label>
+            <input type="email" id="form-email" placeholder="example@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="form-subject">件名</label>
+            <input type="text" id="form-subject" placeholder="件名を入力" />
+          </div>
+          <div class="form-group">
+            <label for="form-message">メッセージ</label>
+            <textarea id="form-message" rows="5" placeholder="メッセージを入力..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit">
+            <i class="fas fa-paper-plane"></i> 送信する
+          </button>
+        </form>
+
+        <!-- 联系信息 + 社交媒体 -->
+        <div class="contact-info reveal">
+          <div class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <h3>Email</h3>
+            <p>lxj20001026@gmai.com</p>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>Location</h3>
+            <p>Tokyo, Japan</p>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-language"></i>
+            <h3>Languages</h3>
+            <p>日本語 / 中文 / English</p>
+          </div>
+
+          <!-- 社交媒体链接 -->
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Qiita"><i class="fab fa-qiita"></i></a>
+            <a href="#" class="social-link" aria-label="Zenn"><i class="fab fa-zenn"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       フッター
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">
+        &copy; 2026 Your Name. All Rights Reserved.
+      </p>
+      <!-- 回到顶部按钮 -->
+      <button id="back-to-top" class="back-to-top" aria-label="トップに戻る">
+        <i class="fas fa-arrow-up"></i>
+      </button>
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       JavaScript
+       ============================================================ -->
+  <script src="js/main.js"></script>
+</body>
+</html>
