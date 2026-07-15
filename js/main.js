@@ -164,9 +164,7 @@ const typewriterEl = document.getElementById("typewriter");
 // 要打出的文字数组（对应不同身份）
 const typeStrings = [
     "李　玄鑑",              
-    "東海大学 情報工学科",
-    "日本 IT 就活中",
-
+    "日本 IT 就活中"
 ];
 
 let typeIndex = 0;        // 当前字符串索引
@@ -350,10 +348,10 @@ const projectsData = [
     description:
       "OpenAI API を活用した対話型 AI チャットボットです。自然言語での質問応答に加え、文脈を保持した継続対話が可能。Flask でバックエンドを構築し、フロントエンドはシンプルな HTML/JS で実装。",
     tech: "Python / Flask / OpenAI API / WebSocket",
-    period: "2023.10 - 2023.12",
+    period: "2025.10 - 2025.12",
     role: "バックエンド開発（個人開発）",
-    github: "#",
-    demo: "#",
+    github: "https://github.com/Empyrean1026/ai-chatbot",
+    demo: "https://github.com/Empyrean1026/ai-chatbot",
   },
   {
     title: "データ分析ダッシュボード",
